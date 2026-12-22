@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, sou Thalles Teixeira!
 
-<!--
-**Freitas-t/Freitas-t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Sistemas Jr. com atuação em automação de processos, integração de sistemas, desenvolvimento de soluções internas e inteligência de dados.
 
-Here are some ideas to get you started:
+Minha trajetória na tecnologia começou resolvendo problemas operacionais reais. Desenvolvo soluções que transformam processos manuais em fluxos automatizados, combinando conhecimento de negócio e desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+| Área | Tecnologias |
+|---|---|
+| Automação | Google Apps Script, Power Automate e Office Scripts |
+| Programação | Python e JavaScript |
+| Dados | SQL, BigQuery, PostgreSQL e Looker Studio |
+| Desenvolvimento web | HTML, CSS e Django |
+| Integrações | APIs REST, Google Workspace e Microsoft 365 |
+| Versionamento | Git e GitHub |
+
+## Projetos em destaque
+
+- [Gerador de UTMs](https://github.com/Freitas-t/gerador-de-UTM) — Automação para geração padronizada de URLs de rastreamento.
+- [Automação de Comunicações](https://github.com/Freitas-t/envio-automatizado-de-email-appsscript) — Processamento e direcionamento automatizado de e-mails com base em regras de negócio.
+
+## Contato
+
+[LinkedIn — Thalles Teixeira](https://www.linkedin.com/in/thalles-teixeira-9597202a4/)
